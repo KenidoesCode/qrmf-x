@@ -1,0 +1,20 @@
+{
+  "name": "qrmf-x",
+  "version": "1.0.0",
+  "description": "QRMF-X — Quantum-Resistant Middleware FRAMEWORK (God Mode Demo)",
+  "main": "middleware/server.js",
+  "scripts": {
+    "start:middleware": "node middleware/server.js",
+    "demo:send": "node demo/send-tx.js",
+    "demo:bench": "node demo/benchmark-test.js"
+  },
+  "author": "Pranav (Keni)",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "body-parser": "^1.20.0",
+    "dotenv": "^16.0.0",
+    "ethers": "^6.6.4",
+    "express": "^4.18.2"
+  }
+}

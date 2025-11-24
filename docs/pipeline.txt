@@ -1,0 +1,4 @@
+Pipeline flow (visual):
+Raw TX --> Classical Verification --> Quantum Signature (ML-DSA simulated)
+        --> Quantum Verification --> Fee Extraction (payable contract)
+        --> Forward to chain connector (Ethereum / Solana / Cosmos / Mock)

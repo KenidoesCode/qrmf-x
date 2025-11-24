@@ -1,0 +1,36 @@
+Video script (3-4 minutes):
+
+Intro (10s):
+"Hi Anush — Pranav here. Quick 3-4 minute demo of QRMF-X — a production-grade plugin-based quantum-resistant middleware."
+
+1) Show repo tree (10s)
+  - Open terminal showing project root qrmf-x
+
+2) Start Hardhat node & deploy (optional local) (20s)
+  - npx hardhat node
+  - npx hardhat run scripts/deploy.js --network localhost
+  - copy contract address into middleware/.env
+
+3) Start middleware (20s)
+  - cd qrmf-x
+  - npm install
+  - set .env (QRMF_CONTRACT_ADDRESS, PRIVATE_KEY, RPC_URL)
+  - node middleware/server.js
+  - show http://localhost:4000/health and plugins list
+
+4) Send demo transaction (30s)
+  - node demo/send-tx.js
+  - show middleware logs:
+    [QRMF-X][Pipeline] Classical -> Quantum -> Verify -> Fee -> Forward
+  - show response fields: quantumSignature, feeRes, txHash (if real)
+
+5) Show /qrmf-benchmark (10s)
+  - curl http://localhost:4000/qrmf-benchmark
+  - explain avg latency and pipeline stages
+
+6) Show keystore & explain rotation (10s)
+  - open core/qrmf-keystore.json
+  - explain rotationIntervalSec
+
+7) Close (10s)
+  - "This is a modular framework. In production swap the simulated ML-DSA plugin with liboqs. Files attached."

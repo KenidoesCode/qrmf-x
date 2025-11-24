@@ -1,0 +1,8 @@
+node_modules/
+frontend/node_modules/
+.env
+.vscode/
+dist/
+build/
+.cache/
+.DS_Store
